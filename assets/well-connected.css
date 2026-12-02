@@ -1,0 +1,82 @@
+/* Focused additions to the native PreTeXt layout. */
+:root {
+  --wc-blue: #205b80;
+  --wc-green: #24674d;
+  --wc-muted: #56636c;
+  --wc-line: #b6c8cf;
+  --wc-wash: #f3f7f8;
+}
+
+.ptx-content {
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.ptx-content p, .ptx-content .para { max-width: 76ch; }
+.ptx-content h1, .ptx-content h2, .ptx-content h3 { line-height: 1.24; }
+.ptx-content a { text-underline-offset: .15em; }
+.ptx-content :focus-visible { outline: 3px solid #d18a08; outline-offset: 3px; }
+.ptx-masthead .logo-link img, .masthead .brandlogo img, .masthead .logo-link img { width: 58px; height: 58px; padding: 4px; background: white; border-radius: 12px; }
+
+.ptx-content .objectives, .ptx-content .outcomes {
+  border: 1px solid var(--wc-line);
+  border-left: 5px solid var(--wc-green);
+  border-radius: .4rem;
+  padding: .8rem 1.05rem;
+  margin: 1.4rem 0;
+}
+
+.ptx-content .assemblage {
+  border: 1px solid var(--wc-line);
+  border-radius: .4rem;
+  padding: .8rem 1.05rem;
+  margin: 1.4rem 0;
+}
+
+/* A Frayer card remains a normal sequence of labelled paragraphs in print
+   and on small screens. Semantic IDs make the teaching meaning explicit. */
+.ptx-content .assemblage[id$="-frayer"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: .75rem;
+  padding: 1rem;
+}
+.ptx-content .assemblage[id$="-frayer"] > .heading,
+.ptx-content .assemblage[id$="-frayer"] > [id$="-centre"] {
+  grid-column: 1 / -1;
+}
+.ptx-content .assemblage[id$="-frayer"] > :is(p, .para) {
+  margin: 0;
+  padding: .8rem;
+  border: 1px solid var(--wc-line);
+  border-radius: .25rem;
+}
+.ptx-content .assemblage[id$="-frayer"] > [id$="-centre"] {
+  border: 2px solid var(--wc-blue);
+  font-weight: 600;
+}
+.ptx-content .assemblage[id$="-frayer"] > :is(p, .para) > em:first-child {
+  display: block;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: .35rem;
+}
+.ptx-content table { font-size: .96em; }
+.ptx-content pre { overflow-x: auto; }
+
+@media (max-width: 700px) {
+  .ptx-content .assemblage[id$="-frayer"] { grid-template-columns: minmax(0, 1fr); }
+  .ptx-content .assemblage[id$="-frayer"] > * { grid-column: 1; }
+}
+
+@media print {
+  .ptx-content { color: #111; line-height: 1.45; }
+  .ptx-content .assemblage[id$="-frayer"] { display: block; }
+  .ptx-content .assemblage[id$="-frayer"] > :is(p, .para) { margin: .4rem 0; }
+  .ptx-content .objectives, .ptx-content .outcomes,
+  .ptx-content .assemblage { background: white; break-inside: avoid; }
+  .ptx-content a { color: inherit; }
+}
+
+.wc-resource-links{display:flex;flex-wrap:wrap;gap:1rem;padding:.7rem 1rem;font:600 1rem/1.5 system-ui,sans-serif;background:#f2f7fa}.wc-resource-links a{color:#075983;text-decoration:underline;text-underline-offset:.18em}
+@media print{.wc-resource-links{display:none}}

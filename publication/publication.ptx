@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication><common><tableofcontents level="2"/></common>
+<html favicon="simple"><tableofcontents focused="yes" preexpanded-levels="1"/>
+<brandlogo source="five-dots.svg" url="../index.html"/>
+<banner subtitle="no" byline="yes"/>
+<css theme="default-modern" palette="blue-green" provide-dark-mode="yes"/>
+<knowl example="no" example-solution="no" exercise-inline="no" definition="no" objectives="no" outcomes="no"/>
+</html>
+<latex print="yes" sides="one" font-size="11"><page><geometry>a4paper,margin=22mm</geometry></page><cover front="digital-media-literacy-cover.pdf"/></latex>
+</publication>

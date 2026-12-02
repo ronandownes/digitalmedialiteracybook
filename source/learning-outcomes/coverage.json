@@ -1,0 +1,106 @@
+{
+  "specification": "June 2025",
+  "outcome_count": 33,
+  "coverage": {
+    "1.1": [
+      "digital-habits"
+    ],
+    "1.2": [
+      "digital-habits"
+    ],
+    "1.3": [
+      "digital-habits"
+    ],
+    "1.5": [
+      "understanding-myself-online"
+    ],
+    "1.4": [
+      "ownership-and-credit"
+    ],
+    "1.6": [
+      "responses-and-charter"
+    ],
+    "1.7": [
+      "responses-and-charter"
+    ],
+    "2.1": [
+      "formats-and-purpose"
+    ],
+    "2.2": [
+      "formats-and-purpose"
+    ],
+    "3.1": [
+      "formats-and-purpose"
+    ],
+    "3.2": [
+      "formats-and-purpose"
+    ],
+    "2.4": [
+      "evaluating-online-content",
+      "following-my-interests-online"
+    ],
+    "2.5": [
+      "evaluating-online-content"
+    ],
+    "2.3": [
+      "following-my-interests-online"
+    ],
+    "2.6": [
+      "algorithms-and-bias"
+    ],
+    "2.7": [
+      "algorithms-and-bias"
+    ],
+    "3.3": [
+      "truth-and-influence"
+    ],
+    "3.4": [
+      "truth-and-influence"
+    ],
+    "3.5": [
+      "truth-and-influence"
+    ],
+    "3.6": [
+      "citizenship-and-decisions"
+    ],
+    "3.7": [
+      "citizenship-and-decisions"
+    ],
+    "3.8": [
+      "montage-and-editing"
+    ],
+    "3.9": [
+      "montage-and-editing"
+    ],
+    "3.10": [
+      "montage-and-editing"
+    ],
+    "4.1": [
+      "rights-and-platforms"
+    ],
+    "4.2": [
+      "rights-and-platforms"
+    ],
+    "4.3": [
+      "rights-and-platforms"
+    ],
+    "4.4": [
+      "rights-and-platforms"
+    ],
+    "4.5": [
+      "ai-dialogue-and-debate"
+    ],
+    "4.6": [
+      "ai-dialogue-and-debate"
+    ],
+    "4.7": [
+      "publishing-online"
+    ],
+    "4.8": [
+      "publishing-online"
+    ],
+    "4.9": [
+      "publishing-online"
+    ]
+  }
+}

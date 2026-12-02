@@ -1,0 +1,7 @@
+output/
+generated-assets/
+__pycache__/
+*.log
+.venv/
+logs/
+.cache/
